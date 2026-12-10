@@ -90,7 +90,7 @@ Il modo più rapido è usare "Trova e sostituisci" di un editor di testo
 | `+39 02 0000 0000` e `+390200000000` | il telefono reale (il secondo è senza spazi) |
 | `Via Esempio 1`, `20100`, `Milano` | l'indirizzo reale |
 | `00000000000` | la Partita IVA |
-| `Nome Tanucci`, `Nome Montella`, `Nome Cognome` | i nomi del team |
+| `Nome Cognome` (le altre due persone del team) | i nomi del team |
 
 Inoltre:
 
