@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrazione di un fiordo nordico all'alba">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3E9EC"/><stop offset="0.6" stop-color="#F2EEE6"/><stop offset="1" stop-color="#F7F5F0"/></linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FB2BC"/><stop offset="1" stop-color="#5E7887"/></linearGradient></defs>
+<rect width="800" height="880" fill="url(#sky)"/>
+<circle cx="560" cy="250" r="70" fill="#F3E6DD"/>
+<path d="M0 420 C120 330 210 300 300 360 C380 410 450 300 560 330 C660 360 720 300 800 320 V880 H0Z" fill="#C7D1D2"/>
+<path d="M0 500 C90 420 190 380 280 450 C350 500 420 470 470 520 L470 880 H0Z" fill="#8FA38E" opacity="0.85"/>
+<path d="M800 470 C700 410 620 430 560 490 C520 530 500 520 470 540 L470 880 H800Z" fill="#7C9180"/>
+<rect y="560" width="800" height="320" fill="url(#water)"/>
+<path d="M0 560 C140 575 260 555 400 568 C540 580 660 560 800 570" fill="none" stroke="#F7F5F0" stroke-opacity="0.5" stroke-width="2"/>
+<path d="M60 640 H300 M420 690 H720 M120 760 H380 M480 820 H700" stroke="#F7F5F0" stroke-opacity="0.25" stroke-width="2" stroke-linecap="round"/>
+<path d="M0 560 C90 600 190 610 280 580 C350 560 420 590 470 575" fill="#7C9180" opacity="0.25"/>
+</svg>
