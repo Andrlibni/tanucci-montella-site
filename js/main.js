@@ -84,10 +84,10 @@
 
   var status = form.querySelector('.form-status');
   var messages = {
-    nome: 'Inserisci il tuo nome.',
-    email: 'Inserisci un indirizzo email valido.',
-    messaggio: 'Scrivi qualche riga sulla tua richiesta.',
-    privacy: 'Per inviare la richiesta serve il consenso privacy.'
+    nome: 'Indichi nome e cognome.',
+    email: 'Indichi un indirizzo email valido.',
+    messaggio: 'Descriva brevemente la Sua richiesta.',
+    privacy: 'Per inviare la richiesta è necessario il consenso al trattamento dei dati.'
   };
 
   function validateField(input) {
@@ -114,7 +114,7 @@
     });
     if (firstInvalid) {
       status.className = 'form-status is-error';
-      status.textContent = 'Controlla i campi evidenziati.';
+      status.textContent = 'Verifichi i campi evidenziati.';
       firstInvalid.focus();
       return;
     }
@@ -134,10 +134,10 @@
       if (!res.ok) throw new Error(res.status);
       form.reset();
       status.className = 'form-status is-success';
-      status.textContent = 'Grazie! Abbiamo ricevuto la tua richiesta e ti ricontatteremo entro 48 ore lavorative.';
+      status.textContent = 'La ringraziamo. La richiesta è stata ricevuta: lo studio La ricontatterà entro 48 ore lavorative.';
     }).catch(function () {
       status.className = 'form-status is-error';
-      status.innerHTML = 'Non è stato possibile inviare il messaggio. Scrivici direttamente a <a href="mailto:info@tanuccimontella.it">info@tanuccimontella.it</a>.';
+      status.innerHTML = 'Non è stato possibile inviare il messaggio. La invitiamo a scrivere direttamente a <a href="mailto:info@tanuccimontella.it">info@tanuccimontella.it</a>.';
     }).finally(function () {
       button.disabled = false;
     });

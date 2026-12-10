@@ -99,7 +99,10 @@ Inoltre:
   testimonianze reali, autorizzate per iscritto dai clienti, oppure la sezione va tolta.
 - **Loghi clienti**: sono loghi inventati. Sostituisci i file `images/cliente-1.svg` … `cliente-6.svg`
   con i loghi reali (solo con il consenso dei clienti), oppure togli la sezione.
-- **Foto**: le immagini sono illustrazioni segnaposto. Puoi sostituirle con foto vere
+- **Foto**: le foto di apertura, "Chi siamo" e news provengono da Unsplash (licenza gratuita,
+  uso commerciale consentito, citazione non obbligatoria) e sono state leggermente schiarite
+  per accordarle alla palette. Le immagini del team sono sagome segnaposto: vanno sostituite
+  con le vostre foto. In generale le immagini sono segnaposto. Puoi sostituirle con foto vere
   mantenendo lo stesso nome del file, oppure cambiando il nome nell'HTML
   (es. `images/team-1.svg` → `images/team-1.jpg`). Formato consigliato: JPG o WebP,
   larghezza massima circa 1600 pixel, peso sotto i 300 KB.
