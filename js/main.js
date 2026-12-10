@@ -84,9 +84,9 @@
 
   var status = form.querySelector('.form-status');
   var messages = {
-    nome: 'Indichi nome e cognome.',
-    email: 'Indichi un indirizzo email valido.',
-    messaggio: 'Descriva brevemente la Sua richiesta.',
+    nome: 'Inserire nome e cognome.',
+    email: 'Inserire un indirizzo email valido.',
+    messaggio: 'Inserire una breve descrizione della richiesta.',
     privacy: 'Per inviare la richiesta è necessario il consenso al trattamento dei dati.'
   };
 
@@ -114,7 +114,7 @@
     });
     if (firstInvalid) {
       status.className = 'form-status is-error';
-      status.textContent = 'Verifichi i campi evidenziati.';
+      status.textContent = 'Verificare i campi evidenziati.';
       firstInvalid.focus();
       return;
     }
@@ -134,7 +134,7 @@
       if (!res.ok) throw new Error(res.status);
       form.reset();
       status.className = 'form-status is-success';
-      status.textContent = 'La ringraziamo. La richiesta è stata inviata e riceverà riscontro entro due giorni lavorativi.';
+      status.textContent = 'Grazie, abbiamo ricevuto la vostra richiesta. Vi ricontatteremo entro 48 ore lavorative.';
     }).catch(function () {
       status.className = 'form-status is-error';
       status.innerHTML = 'Non è stato possibile inviare il messaggio. È possibile scrivere direttamente a <a href="mailto:info@tanuccimontella.it">info@tanuccimontella.it</a>.';
