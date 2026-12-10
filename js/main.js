@@ -134,10 +134,10 @@
       if (!res.ok) throw new Error(res.status);
       form.reset();
       status.className = 'form-status is-success';
-      status.textContent = 'La ringraziamo. La richiesta è stata ricevuta: lo studio La ricontatterà entro 48 ore lavorative.';
+      status.textContent = 'La ringraziamo. La richiesta è stata inviata e riceverà riscontro entro due giorni lavorativi.';
     }).catch(function () {
       status.className = 'form-status is-error';
-      status.innerHTML = 'Non è stato possibile inviare il messaggio. La invitiamo a scrivere direttamente a <a href="mailto:info@tanuccimontella.it">info@tanuccimontella.it</a>.';
+      status.innerHTML = 'Non è stato possibile inviare il messaggio. È possibile scrivere direttamente a <a href="mailto:info@tanuccimontella.it">info@tanuccimontella.it</a>.';
     }).finally(function () {
       button.disabled = false;
     });
